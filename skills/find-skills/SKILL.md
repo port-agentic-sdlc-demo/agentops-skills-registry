@@ -3,7 +3,7 @@ name: find-skills
 description: Discover published agent skills in the organization Port skills registry before building new ones. Use when the user asks how to do a task, wants a skill for X, or plans to create a new skill.
 metadata:
   version: "0.1.0"
-  team: platform
+  team: platform_team
 ---
 
 # Find skills

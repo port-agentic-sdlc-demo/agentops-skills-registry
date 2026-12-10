@@ -3,7 +3,7 @@ name: mcp-usage-policy
 description: Guide agents to use approved MCP servers and virtual MCP endpoints from the Port registry. Use when connecting tools, requesting new MCP access, or scoping what an agent may call.
 metadata:
   version: "0.1.0"
-  team: platform
+  team: platform_team
 ---
 
 # MCP usage policy

@@ -3,7 +3,7 @@ name: scorecard-readiness
 description: Check scorecard compliance for catalog entities before change or deploy. Use when the user asks if a service is production-ready, what blocks the next maturity level, or whether standards pass.
 metadata:
   version: "0.1.0"
-  team: platform
+  team: platform_team
 ---
 
 # Scorecard readiness

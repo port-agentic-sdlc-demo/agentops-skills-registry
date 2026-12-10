@@ -3,7 +3,7 @@ name: service-context-query
 description: Query the Port catalog for service ownership, repositories, dependencies, and related context. Use when asked who owns a service, what repo backs it, or how entities relate in the context lake.
 metadata:
   version: "0.1.0"
-  team: platform
+  team: platform_team
 ---
 
 # Service context query

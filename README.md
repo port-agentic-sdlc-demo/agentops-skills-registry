@@ -11,7 +11,7 @@ Each skill is a folder under `skills/<skill-name>/` with a required `SKILL.md` (
 - **name** — lowercase with hyphens (matches folder name).
 - **description** — when an agent should load this skill (used for discovery).
 - **metadata.version** — semver string for the registry.
-- **metadata.team** — optional Port team identifier for ownership scoping.
+- **metadata.team** — optional Port **team entity identifier** (e.g. `platform_team`), not the team display name.
 
 ## Port
 
