@@ -24,3 +24,5 @@ From a skill’s entity page in Port, use the calculated install command, or:
 ```bash
 npx skills add https://github.com/port-agentic-sdlc-demo/agentops-skills-registry/tree/main/skills/<skill-name>
 ```
+<!-- Factory demo: stable PR for AgentOps implementer stub (Option A). -->
+
